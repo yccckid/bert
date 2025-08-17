@@ -1,0 +1,39 @@
+# YOLO11 Construction Elements Segmentation Dataset Configuration
+
+# Dataset paths
+path: ./datasets/construction_elements  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val      # val images (relative to 'path')
+test: images/test    # test images (optional)
+
+# Classes for construction site building structural elements
+nc: 12  # number of classes
+names:
+  0: concrete_column      # 混凝土柱
+  1: steel_beam          # 钢梁
+  2: concrete_slab       # 混凝土板
+  3: brick_wall          # 砖墙
+  4: steel_frame         # 钢架
+  5: concrete_beam       # 混凝土梁
+  6: reinforcement_bar   # 钢筋
+  7: formwork           # 模板
+  8: scaffolding        # 脚手架
+  9: crane              # 起重机
+  10: excavator         # 挖掘机
+  11: construction_vehicle  # 施工车辆
+
+# Data augmentation settings
+augment: true
+mosaic: 0.5
+mixup: 0.1
+copy_paste: 0.3
+degrees: 10.0
+translate: 0.1
+scale: 0.9
+shear: 2.0
+perspective: 0.0
+flipud: 0.0
+fliplr: 0.5
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
